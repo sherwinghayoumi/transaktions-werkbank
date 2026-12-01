@@ -1,0 +1,17 @@
+{
+  "name": "transaktions-werkbank",
+  "description": "Sechs Skills für die Transaktionsarbeit nach deutschem Recht: Entwürfe zur anwaltlichen Prüfung, keine Rechtsberatung.",
+  "owner": {
+    "name": "Futura Intelligence"
+  },
+  "plugins": [
+    {
+      "name": "werkbank",
+      "source": "./werkbank",
+      "description": "NDA-Triage, Eckpunkte-Prüfung, DD-Anforderungsliste, DD-Red-Flag-Bericht, Garantie-Abgleich, Signing-/Closing-Checkliste.",
+      "author": {
+        "name": "Futura Intelligence"
+      }
+    }
+  ]
+}
