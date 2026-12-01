@@ -87,5 +87,4 @@ Die Werkbank ist ein Muster. Wer mehr braucht, findet bei Futura Intelligence f�
 4. **Agentensystem:** Ein Agentensystem f체r mehrstufige Abl채ufe 체ber einen einzelnen Skill hinaus (Angebot 02).
 5. **Schulung:** Schulung Ihres Teams, damit es eigene Agenten selbst entwirft und pr체ft (Angebot 03).
 
-Erstgespr채ch (15 Minuten, unverbindlich): https://calendly.com/s-ghayoumi-futura-intelligence/15-minute-meeting
 Kontakt: s.ghayoumi@futura-intelligence.de
